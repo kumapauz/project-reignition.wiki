@@ -1,4 +1,3 @@
-# Programs and Files
 This section contains information on the programs and files that are needed to work on the project, split into separate categories based on what you're planning to do. Of course, make sure you're on the [Discord Server](https://discord.gg/bYnQegfmy5).
 
 Note: If you're already an experienced developer, you may be able to replace some of these programs with your own personal preferences, but these are the baselines that I currently use.
