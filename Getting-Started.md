@@ -17,3 +17,31 @@ Everybody working on the project is going to need these.
 * [Dolphin](https://dolphin-emu.org/) - You'll need this to extract the original ROM files.
 * [Original Game's ISO](https://project-reignition.gitbook.io/wiki/asset-guidelines/source-files#where-can-i-find-the-original-games-rom) - Region doesn't matter.
 * [SEGA NN Tools](https://github.com/Argx2121/Sega_NN_tools/releases/tag/0.7.5) v0.7.5 - Used to import the original game's models into Blender. MAKE SURE YOU'RE ON THE CORRECT VERSION!
+
+
+## How to Clone the Github Project
+Before you can make any contributions, you'll first need to set up a local copy of the GitHub project.
+* Make sure you've downloaded the [project prerequisites](https://project-reignition.gitbook.io/wiki/contributing/getting-started/programs-and-files#common-programs).
+* Open GitHub Desktop and sign in with your GitHub account.
+* Select "File -> Clone Repository -> URL."
+* Enter Kuma-Boo/project-reignition and save the repository in a sensible location.
+* Select Clone and wait for the process to complete.
+* Open Godot and import.
+* After importing the project in Godot, wait for it to finish the process. You may need to unfocus and refocus the Godot window to complete the importing process.
+* In Godot's file browser, search for .gltf, select everything, [Right Click] and select "Reimport."
+* In Github Desktop, select all the changed files with [Ctrl + A], [Right Click] and select "Discard All Changes."
+* Build the project, then enable all the plugins in Project Settings -> Plugins if they are not already enabled.
+
+## Importing Troubleshooting
+* Github gets stuck/fails when cloning the project!
+Retry cloning at a later time.
+* When I open the project in Godot, I get a bunch of errors.
+This is normal and will fix itself once you build the project. Simply close out any errors that appear and continue following the steps listed above.
+* I don't see the reimport option when selecting the .gltf files.
+Click the square icon in the upper right corner of file system so it excludes folders, then try again.
+* Videos are missing.
+This is normal. Due to their size, video files are a separate optional download. If you want to fix this, download this file and extract it into the project. The "stream" folder should be in the project's existing "video" folder. Cutscenes are being reworked into the mp4 format for more quality and downloads for it are unavailable at the moment.
+* All/Some of my level textures are missing!
+You may need to repeat step 7.
+* Sonic isn't animating properly and is stuck in a T-Pose.
+You may need to repeat step 8.
