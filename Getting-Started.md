@@ -45,3 +45,13 @@ Before you can make any contributions, you'll first need to set up a local copy 
 * You may need to repeat step 8.
 > _Sonic isn't animating properly and is stuck in a T-Pose!_
 * You may need to repeat step 9.
+
+## Submitting Changes
+1. Changes are made through **Branches** and **Pull Requests** (PRs).
+1. Make sure you have all the prerequisites from the [Programs and Files](https://project-reignition.gitbook.io/wiki/contributing/getting-started/programs-and-files) page.
+1. Create a branch in GitHub Desktop by selecting "Current Branch -> New Branch." Try to keep your branch names short and descriptive.
+1. Make your changes (or bring all your changes from the previous branch if prompted).
+1. Commit your changes.
+1. Push your commits to your branch.
+1. Create a [Pull Request (PR)](https://github.com/Kuma-Boo/sonic-wildfire-remake/pulls) in GitHub.
+1. Wait for someone to review it (You can always send a message on Discord if nobody seems to get around to it).
