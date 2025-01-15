@@ -1,29 +1,18 @@
 ## Controls
 Controls can be customized in the options menu. The default controls are shown below.
 
-_Menu Controls_
-
-Navigate - Left Stick/Arrow Keys
-
-Confirm - Xbox A, PlayStation Cross, Nintendo B, Keyboard V
-
-Cancel - Xbox B, PlayStation Circle, Nintendo A, Keyboard C
-
-Pause - Xbox Menu, PlayStation Options, Nintendo Plus, Keyboard Enter
+## Menu Controls
+* Navigate - Left Stick/Arrow Keys
+* Confirm - Xbox A, PlayStation Cross, Nintendo B, Keyboard V
+* Cancel - Xbox B, PlayStation Circle, Nintendo A, Keyboard C
+* Pause - Xbox Menu, PlayStation Options, Nintendo Plus, Keyboard Enter
 
 ## Basic Gameplay Controls
-
-For a list of moves, see the Basic Actions section.
-
-Move - Left Stick/Arrow Keys
-
-Jump - Xbox A, PlayStation Cross, Nintendo B, Keyboard V
-
-Crouch - Xbox B, PlayStation Circle, Nintendo A, Keyboard C
-
-Speed Break - Xbox RB, PlayStation R1, Nintendo R, Keyboard X
-
-Time Break - Xbox LB, PlayStation L1, Nintendo L, Keyboard Z
+* Move - Left Stick/Arrow Keys
+* Jump - Xbox A, PlayStation Cross, Nintendo B, Keyboard V
+* Crouch - Xbox B, PlayStation Circle, Nintendo A, Keyboard C
+* Speed Break - Xbox RB, PlayStation R1, Nintendo R, Keyboard X
+* Time Break - Xbox LB, PlayStation L1, Nintendo L, Keyboard Z
 
 ## Basic Actions
 * Jump - Press and hold [JUMP].
