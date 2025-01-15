@@ -40,7 +40,7 @@ Before you can make any contributions, you'll first need to set up a local copy 
 > _I don't see the reimport option when selecting the .gltf files._
 * Click the square icon in the upper right corner of file system so it excludes folders, then try again.
 > _Videos are missing!_
-This is normal. Due to their size, video files are a separate optional download. If you want to fix this, download this file and extract it into the project. The "stream" folder should be in the project's existing "video" folder. Cutscenes are being reworked into the mp4 format for more quality and downloads for it are unavailable at the moment.
+* This is normal. Due to their size, video files are a separate optional download. If you want to fix this, download this file and extract it into the project. The "stream" folder should be in the project's existing "video" folder. Cutscenes are being reworked into the mp4 format for more quality and downloads for it are unavailable at the moment.
 > _All/Some of my level textures are missing!_
 * You may need to repeat step 8.
 > _Sonic isn't animating properly and is stuck in a T-Pose!_
