@@ -1,4 +1,4 @@
-This page contains information on the programs and files that are needed to work on the project, split into separate categories based on what you're planning to do. Of course, make sure you're on the [Discord Server](https://discord.gg/bYnQegfmy5).
+This page contains information on the programs and files that are needed to work on the project, split into separate categories based on what you're planning to do. Of course, make sure you're on the [Discord Server](https://discord.gg/bYnQegfmy5). The github can be found [here](https://github.com/Kuma-Boo/sonic-wildfire-remake).
 
 Note: If you're already an experienced developer, you may be able to replace some of these programs with your own personal preferences, but these are the baseline programs that I currently use.
 
@@ -21,27 +21,27 @@ Everybody working on the project is going to need these.
 
 ## How to Clone the Github Project
 Before you can make any contributions, you'll first need to set up a local copy of the GitHub project.
-* Make sure you've downloaded the [project prerequisites](https://project-reignition.gitbook.io/wiki/contributing/getting-started/programs-and-files#common-programs).
-* Open GitHub Desktop and sign in with your GitHub account.
-* Select "File -> Clone Repository -> URL."
-* Enter Kuma-Boo/project-reignition and save the repository in a sensible location.
-* Select Clone and wait for the process to complete.
-* Open Godot and import.
-* After importing the project in Godot, wait for it to finish the process. You may need to unfocus and refocus the Godot window to complete the importing process.
-* In Godot's file browser, search for .gltf, select everything, [Right Click] and select "Reimport."
-* In Github Desktop, select all the changed files with [Ctrl + A], [Right Click] and select "Discard All Changes."
-* Build the project, then enable all the plugins in Project Settings -> Plugins if they are not already enabled.
+1. Make sure you've downloaded the [project prerequisites](https://project-reignition.gitbook.io/wiki/contributing/getting-started/programs-and-files#common-programs).
+1. Open GitHub Desktop and sign in with your GitHub account.
+1. Select "File -> Clone Repository -> URL."
+1. Enter Kuma-Boo/project-reignition and save the repository in a sensible location.
+1. Select Clone and wait for the process to complete.
+1. Open Godot and import.
+1. After importing the project in Godot, wait for it to finish the process. You may need to unfocus and refocus the Godot window to complete the importing process.
+1. In Godot's file browser, search for .gltf, select everything, [Right Click] and select "Reimport."
+1. In Github Desktop, select all the changed files with [Ctrl + A], [Right Click] and select "Discard All Changes."
+1. Build the project, then enable all the plugins in Project Settings -> Plugins if they are not already enabled.
 
 ## Importing Troubleshooting
-* Github gets stuck/fails when cloning the project!
-Retry cloning at a later time.
-* When I open the project in Godot, I get a bunch of errors.
-This is normal and will fix itself once you build the project. Simply close out any errors that appear and continue following the steps listed above.
-* I don't see the reimport option when selecting the .gltf files.
-Click the square icon in the upper right corner of file system so it excludes folders, then try again.
-* Videos are missing.
+> _Github gets stuck/fails when cloning the project!_
+* Retry cloning at a later time.
+> _When I open the project in Godot, I get a bunch of errors!_
+* This is normal and will fix itself once you build the project. Simply close out any errors that appear and continue following the steps listed above.
+> _I don't see the reimport option when selecting the .gltf files._
+* Click the square icon in the upper right corner of file system so it excludes folders, then try again.
+> _Videos are missing!_
 This is normal. Due to their size, video files are a separate optional download. If you want to fix this, download this file and extract it into the project. The "stream" folder should be in the project's existing "video" folder. Cutscenes are being reworked into the mp4 format for more quality and downloads for it are unavailable at the moment.
-* All/Some of my level textures are missing!
-You may need to repeat step 7.
-* Sonic isn't animating properly and is stuck in a T-Pose.
-You may need to repeat step 8.
+> _All/Some of my level textures are missing!_
+* You may need to repeat step 8.
+> _Sonic isn't animating properly and is stuck in a T-Pose!_
+* You may need to repeat step 9.
