@@ -32,7 +32,7 @@ Before you can make any contributions, you'll first need to set up a local copy 
 1. In Github Desktop, select all the changed files with [Ctrl + A], [Right Click] and select "Discard All Changes."
 1. Build the project, then enable all the plugins in Project Settings -> Plugins if they are not already enabled.
 
-## Importing Troubleshooting
+## Cloning/Godot Troubleshooting
 > _Github gets stuck/fails when cloning the project!_
 * Retry cloning at a later time.
 > _When I open the project in Godot, I get a bunch of errors!_
