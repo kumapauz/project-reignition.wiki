@@ -47,7 +47,7 @@ Before you can make any contributions, you'll first need to set up a local copy 
 * You may need to repeat step 9.
 
 ## Submitting Changes
-1. Changes are made through **Branches** and **Pull Requests** (PRs).
+Changes are made through **Branches** and **Pull Requests** (PRs).
 1. Make sure you have all the prerequisites from the [Programs and Files](https://project-reignition.gitbook.io/wiki/contributing/getting-started/programs-and-files) page.
 1. Create a branch in GitHub Desktop by selecting "Current Branch -> New Branch." Try to keep your branch names short and descriptive.
 1. Make your changes (or bring all your changes from the previous branch if prompted).
