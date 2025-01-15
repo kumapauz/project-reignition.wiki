@@ -28,7 +28,7 @@ Before you can make any contributions, you'll first need to set up a local copy 
 1. Select Clone and wait for the process to complete.
 1. Open Godot and import.
 1. After importing the project in Godot, wait for it to finish the process. You may need to unfocus and refocus the Godot window to complete the importing process.
-1. In Godot's file browser, search for .gltf, select everything, [Right Click] and select "Reimport."
+1. In Godot's file browser, search for .gltf, select everything, [Right Click] and select "Reimport." ![](https://project-reignition.gitbook.io/~gitbook/image?url=https%3A%2F%2F1117532083-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F2lYIXc1xXqudKFx0T4dj%252Fuploads%252F1LDKX6NhDYzCWLQxP9QB%252Fimage.png%3Falt%3Dmedia%26token%3Dfab20dbe-d447-4787-9d16-716d592c8647&width=300&dpr=2&quality=100&sign=887311ba&sv=2)
 1. In Github Desktop, select all the changed files with [Ctrl + A], [Right Click] and select "Discard All Changes."
 1. Build the project, then enable all the plugins in Project Settings -> Plugins if they are not already enabled.
 
