@@ -5,4 +5,4 @@ need.
 
 Project Reignition is a fanmade project with the primary focused goal of porting Sonic and the Secret Rings to PC and improving performance and gameplay.
 
-Distribution of the project is not restricted and is _free_. _**DO NOT PAY! **_
+Distribution of the project is not restricted and is _free_. _** DO NOT PAY! **_
