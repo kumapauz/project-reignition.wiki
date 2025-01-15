@@ -13,3 +13,5 @@ The aim of this project is to remake Sonic and the Secret Rings in a way that is
     Cleaner animations
 
     Better scoring system
+
+    Newly scored music and remixes
