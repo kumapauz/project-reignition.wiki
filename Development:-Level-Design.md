@@ -25,11 +25,21 @@ _**Static.tscn**_ contains all the level data that is shared between different v
 
 To create a Static.tscn, follow these steps:
 
-1. Under the Scene menu, click New Scene.
-1. Add a new Node3D and rename it to Static.
-1. Select Static and add StageSettings.cs in the inspector.
-1. Instance Collision.tscn. Creating Collision.tscn has its own section.
-1. Create a new Node3D called Visuals. Import the level geometry as children of Visuals. Add a Culling Map as needed.
-1. Create a new Node3D and rename it to Paths. Add Path nodes as children of Paths. Add PathTriggers as needed. 
+1. Under the Scene menu, click **New Scene**.
+1. Add a new Node3D and rename it to **Static**.
+1. Select Static and add _StageSettings.cs_ in the inspector.
+1. Instance _Collision.tscn_. Creating Collision.tscn has its own section.
+1. Create a new Node3D called **Visuals**. Import the level geometry as children of Visuals. Add a Culling Map as needed.
+1. Create a new Node3D and rename it to Paths. Add Path nodes as children of _Paths_. Add PathTriggers as needed. 
 1. Add a WorldEnvironment node and set its Environment resource to the level's environment resource. 
-1. Create a new Node3Dand rename it to Camera. Add CameraTriggers as needed.
+1. Create a new Node3Dand rename it to _Camera_. Add CameraTriggers as needed.
+
+## Creating Collision.tscn
+_**Collision.tscn**_ contains all of a level's static collision data. To create this file, follow the steps listed below:
+1. Create the level's collision data in **Blender**. 
+1. Export your model as "_Collision.gltf_" using the settings from the [model export guide]()
+1. Open Godot and find _Collision.gltf_ in the FileSystem.
+1. Double click Collision.gltf to open the .gltf import settings.
+1. For each mesh listed under Scene, enable _**Generate -> Physics**_ and set the Shape Type to Trimesh.
+1. Create a New Inherited Scene using _Collision.gltf_ as the base and save it as _Collision.tscn_.
+1. Add tags and culling triggers as needed.
