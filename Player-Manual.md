@@ -27,4 +27,6 @@ Controls can be customized in the options menu. The default controls are shown b
 ## Tips for Gold Medals
 Project Reignition is designed to be difficult but fair. If you can't seem to get a gold medal, re-assess your approach.
 * Gold medals require rings to score, time is weighted less heavily.
+* Ring chains are indicated by a gauge that slowly depletes while not collecting rings. A larger ring chain will give a bigger score bonus.
+* Platinum rings are hidden throughout levels, and are the main key to achieving a high score.
 * Re-allocate skills if needed, HOWEVER, all medals can be acquired at base skill level!
